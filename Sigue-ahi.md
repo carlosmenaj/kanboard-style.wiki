@@ -1,1 +1,5 @@
-Vamos a ver si reconoce esta página. 
+ACCIONES DE EPISODIO.La Presencia del Mercado
+ARGUMENTO REPRESENTATIVO.Los Términos de Competencia 
+       ROLES DE IDENTIFICACIÓN.Establecer las Tipologías Competitivas
+          ACCIONES DE APLICACIONES.Definición de los Tipos
+               ARGUMENTO PROPOSITIVO.Mercado de Alta Competencia.
